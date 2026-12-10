@@ -3,7 +3,7 @@
  "package": "ncnn",
  "version": "1.0.0",
  "title": "مكتبة ncnn للغة APL",
- "description": "مكتبة ncnn للغة APL. كلمات عربية للغة APL تلف حزمة ncnn.",
+ "description": "استدلال الشبكات العصبية على الهواتف بأسماء عربية: نماذج جاهزة مثل RetinaFace وPeleeNet.",
  "entry": "ncnn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
